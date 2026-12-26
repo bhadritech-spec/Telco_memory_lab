@@ -10,7 +10,7 @@ def build_context(user_msg: str) -> list[dict]:
     # THIS is context engineering: you decide exactly what the model sees.
     # Right now it's trivial. It won't stay that way.
     return [
-        {"role": "user", "content": user_msg},
+        {"role": "user", "content": "user_msg"},
     ]
 
 
